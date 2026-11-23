@@ -89,10 +89,10 @@
    "file": "2d-data-loop.mp4",
    "w": 1280,
    "h": 800,
-   "bytes": 883459,
-   "crf": 25,
+   "bytes": 990019,
+   "crf": 24,
    "dur": 5.97,
-   "source": "NEW/N3_lens_slow.mp4",
+   "source": "NEW/N3_lens_slow_immgenmaps.mp4",
    "corner": "br"
   }
  },
@@ -497,6 +497,6 @@
    "w": 1200,
    "h": 630
   },
-  "thumb_alt": "The colon section as three glass plates above the table, coloured by compartment, lineage and cell type: the three levels of its cell-type hierarchy."
+  "thumb_alt": "The colon section as three glass plates above the table, coloured by class, type and cell type: the three levels of its cell-type hierarchy."
  }
 }

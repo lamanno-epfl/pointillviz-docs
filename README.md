@@ -1,6 +1,6 @@
 # docs.pointillviz.com
 
-The PointillViz documentation: fifteen tutorials in five groups, a docs home with search, and a 404 page. GitHub Pages serves this folder as it is (`CNAME`, `.nojekyll`), so there is no build step at serve time.
+The PointillViz documentation: sixteen tutorials in six groups, a docs home with search, and a 404 page. GitHub Pages serves this folder as it is (`CNAME`, `.nojekyll`), so there is no build step at serve time.
 
 Every page except the shared design system is **generated** from one data file. Edit the data, then regenerate. Do not edit the generated HTML by hand: the next build overwrites it.
 
@@ -24,7 +24,7 @@ The generators live in the web workspace, one folder up from this one (`tools/`)
 python3 -B tools/build_docs.py
 ```
 
-That rewrites the home, the fifteen pages, the 404 page, the sitemap and the search index (inlined in every page). It uses only the Python standard library.
+That rewrites the home, the sixteen pages, the 404 page, the sitemap and the search index (inlined in every page). It uses only the Python standard library.
 
 GitHub Pages serves `404.html` at any unknown address, also a deep one (`/a/b/`). On the live site the page then sets its base to the site root, writes its stylesheets and scripts after that base (and lazy-loads its logos), so the browser never fetches them from the missing folder; without scripts, `<noscript>` links still style it.
 
@@ -87,7 +87,7 @@ A page is one entry of `pages` in `data/pages.json`:
 | `keywords` | Hidden search terms: other names and spellings people type (`UMAP`, `MCP`, `tiff`, `h5ad`), and the names of the tools a page will cover. A result found only through one says so ("Covers UMAP") |
 | `links` | Optional buttons beside the page's status and links on its card, to the other two sites only (the Tool Store page links the store and its Build & publish page) |
 | `sections` | The outline. Each `preview` lists the house-style blocks of the placeholder; it shows two skeleton lines and the first block named. A section's own `keywords` send a match to that section: "violin" opens 2D data at The Tools gallery |
-| `figure` | The page's real capture: `alt`, `caption`, `meta` (technology · tissue · scale), and `note` when a picture needs a caption wherever it appears (the simulated molecule positions). The Multimodal page's figure also lists its `plates` (one per modality, with its hue) |
+| `figure` | The page's real capture: `alt`, `caption`, `meta` (technology · tissue · scale), and `note` when a picture needs a caption wherever it appears. The Multimodal page's figure also lists its `plates` (one per modality, with its hue) |
 
 The home's "Start here" path is `site.start_here.steps`: each step names a page and gives it one short line of its own (the cards below carry the full summaries).
 
@@ -96,7 +96,7 @@ A new page also needs its capture: add it to `SOURCES` in `tools/build_docs_medi
 ## House rules
 
 - Copy follows `brief/CONTENT.md` in the workspace: precise, calm, no hype, README spelling (colour, visualize). An Assistant result is model output; say what the Assistant allows, never that it is right.
-- Real content only: every picture shows one of the six example datasets of the app (the mouse colon, the mouse maternal-fetal interface and the mouse tissue array, all Xenium 5K; the 3D E7 embryo; the 3D HER2+ breast cancer; the multi-modal mouse brain), captured from the app or drawn from its own data, or shows no data at all (a bare control, the store website). No dataset ID appears in a picture or in the text. Molecule pictures of the colon carry "Molecule positions simulated from the measured counts."
+- Real content only: every picture shows one of the six example datasets of the app (the mouse colon, the mouse maternal-fetal interface and the mouse tissue array, all Xenium 5K; the 3D E7 embryo; the 3D HER2+ breast cancer; the multi-modal mouse brain), captured from the app or drawn from its own data, or shows no data at all (a bare control, the store website). No dataset ID appears in a picture or in the text.
 - Short pages: a step is an instruction in bold plus at most one short sentence, a section is a task, and a picture replaces a paragraph. No small text under tab names, buttons or pictures, and at most two callouts on a page. Prefer pictures of the data in its colours to crops of grey panels.
 - Links inside the site are relative. Links to the other two sites are `https://pointillviz.com/` and `https://store.pointillviz.com/`.
 - Nothing links to the PointillViz source code, and nothing credits a lab or an institute. Anything not available yet is `href="#"` with `data-placeholder`, and shows "Coming soon".
