@@ -942,8 +942,8 @@
         }
       ],
       "figure": {
-        "alt": "The Image tab beside the H&E image of a mouse colon section: the H&E and Channels images, opacity, cells hidden, the levels histogram with gamma, and saturation.",
-        "caption": "The Image tab: H&E under the cells, with its opacity, levels and gamma."
+        "alt": "The Image tab beside a mouse colon section in its four fluorescence channels, mixed: H&E off, Channels on, cells hidden, one levels card per channel.",
+        "caption": "The Image tab: four channels mixed, each with its own colour and levels."
       }
     },
     {
