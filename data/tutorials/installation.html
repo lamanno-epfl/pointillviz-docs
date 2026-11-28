@@ -5,22 +5,46 @@
 <li>For ChatGPT Codex only: Node.js 18 or newer, with npm. The Node.js of Ubuntu 22.04’s apt (12) is too old.</li>
 </ul>
 
-<h2>Install pixi</h2>
-<p>PointillViz installs with <a href="https://pixi.sh">pixi</a>, which brings Python and every package PointillViz uses, at the versions <code>pixi.lock</code> pins. Install it once, then open a new terminal. On Windows, use PowerShell.</p>
+<h2>Install PointillViz</h2>
+<div class="dv-choice" data-pv-tabs>
+<div class="dv-choice__list" role="tablist" aria-label="Way to install">
+<button class="dv-choice__tab" type="button" role="tab" id="install-terminal" aria-controls="install-terminal-p" aria-selected="true"><span class="dv-choice__name">Terminal</span><span class="dv-choice__by">macOS · Linux · Windows</span></button>
+<button class="dv-choice__tab" type="button" role="tab" id="install-installer" aria-controls="install-installer-p" aria-selected="false" tabindex="-1"><span class="dv-choice__name">Installer</span><span class="dv-choice__by">macOS · Linux</span></button>
+</div>
+<div class="dv-choice__panel" role="tabpanel" id="install-terminal-p" aria-labelledby="install-terminal">
+<h3 class="dv-choice__heading">Terminal</h3>
+<ol class="pv-steps">
+<li><p class="pv-steps__title">Install pixi</p>
+<p>It brings Python and every package PointillViz uses, at the versions <code>pixi.lock</code> pins. Install it once, then open a new terminal. On Windows, use PowerShell.</p>
 <figure class="pv-code" id="get-pixi">
 <pre data-os="unix"><code>curl -fsSL https://pixi.sh/install.sh | sh</code></pre>
 <pre data-os="win"><code>powershell -ExecutionPolicy Bypass -c "irm -useb https://pixi.sh/install.ps1 | iex"</code></pre>
-</figure>
-
-<h2>Install PointillViz</h2>
+</figure></li>
+<li><p class="pv-steps__title">Clone PointillViz and build its environment</p>
 <figure class="pv-code">
 <pre><code>git clone https://github.com/lamanno-epfl/PointillViz.git
 cd PointillViz
 pixi install</code></pre>
 </figure>
-<p><code>pixi install</code> builds PointillViz’s environment, exactly as <code>pixi.lock</code> pins it.</p>
+<p><code>pixi install</code> builds PointillViz’s environment, exactly as <code>pixi.lock</code> pins it.</p></li>
+</ol>
+</div>
+<div class="dv-choice__panel" role="tabpanel" id="install-installer-p" aria-labelledby="install-installer">
+<h3 class="dv-choice__heading">Installer</h3>
+<ol class="pv-steps">
+<li><p class="pv-steps__title">Get PointillViz</p>
+<p>Clone it with git, or download it from GitHub with <strong>Code › Download ZIP</strong> and unpack it where PointillViz should live.</p></li>
+<li><p class="pv-steps__title">Run the installer in its <code>installers</code> folder</p>
+<p>On a Mac, open <code>PointillViz-Installer.dmg</code> and double-click <strong>Install PointillViz</strong>; on Linux, run <code class="dv-nw">bash installers/install.sh</code> in the PointillViz folder. It adds pixi when it is missing; the first time takes 5 to 15 minutes.</p></li>
+<li><p class="pv-steps__title">Open the PointillViz app</p>
+<p>The installer adds it to Applications on a Mac, and to the applications menu on Linux. It starts PointillViz and opens it in your browser.</p></li>
+</ol>
+<aside class="pv-callout pv-callout--caution"><p>If macOS cannot verify <strong>Install PointillViz</strong>, open <strong>System Settings › Privacy &amp; Security</strong>, click <strong>Open Anyway</strong>, then double-click it again.</p></aside>
+</div>
+</div>
 
 <h2>Run PointillViz</h2>
+<p>Open the <strong>PointillViz</strong> app, or run this in the PointillViz folder:</p>
 <figure class="pv-code">
 <pre><code>pixi run serve</code></pre>
 </figure>

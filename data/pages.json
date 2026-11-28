@@ -92,16 +92,16 @@
       "id": "layers"
     },
     {
+      "name": "Analyse",
+      "id": "analyse"
+    },
+    {
       "name": "Results",
       "id": "results"
     },
     {
       "name": "Extend",
       "id": "extend"
-    },
-    {
-      "name": "ImmGen",
-      "id": "immgenmaps"
     }
   ],
   "pages": [
@@ -109,7 +109,7 @@
       "slug": "installation",
       "group": "Start",
       "title": "Installation",
-      "summary": "Install pixi and PointillViz, start the viewer, and sign in to an AI runtime for the Assistant.",
+      "summary": "Install PointillViz from a terminal or with the installer, start it, and sign in to an AI runtime.",
       "keywords": [
         "install",
         "installing",
@@ -122,7 +122,16 @@
         "Windows",
         "PowerShell",
         "terminal",
-        "command line"
+        "command line",
+        "installer",
+        "dmg",
+        "PointillViz-Installer.dmg",
+        "install.sh",
+        "Download ZIP",
+        "ZIP",
+        "Open Anyway",
+        "Applications",
+        "app"
       ],
       "sections": [
         {
@@ -141,26 +150,26 @@
           ]
         },
         {
-          "title": "Install pixi",
-          "preview": [
-            "code"
-          ],
-          "keywords": [
-            "environment"
-          ]
-        },
-        {
           "title": "Install PointillViz",
           "preview": [
-            "code"
+            "steps"
           ],
           "keywords": [
+            "environment",
             "git clone",
             "clone",
             "GitHub",
             "repository",
             "pixi install",
-            "pixi.lock"
+            "pixi.lock",
+            "pixi",
+            "installer",
+            "dmg",
+            "install.sh",
+            "Download ZIP",
+            "Open Anyway",
+            "Applications",
+            "Terminal"
           ]
         },
         {
@@ -186,7 +195,8 @@
             "ssh",
             "serve.sh",
             "Python",
-            "without pixi"
+            "without pixi",
+            "PointillViz app"
           ]
         },
         {
@@ -227,9 +237,8 @@
         }
       ],
       "figure": {
-        "alt": "The PointillViz home page in a browser: the dotted PointillViz wordmark, the search, Upload and Random, and the Showcase of seven specimens with its first, a 3D mouse embryo, on the turntable.",
-        "caption": "The home page at http://localhost:8090 once PointillViz runs: each dataset you add is a specimen in the Showcase.",
-        "meta": "pixi run serve · localhost:8090"
+        "alt": "The PointillViz wordmark above the six example datasets, from flat sections to 3D volumes and a brain’s five modalities as layers.",
+        "caption": "The six example datasets: flat sections, 3D volumes and a brain’s five modalities."
       }
     },
     {
@@ -1067,6 +1076,159 @@
       ]
     },
     {
+      "slug": "built-in-tools",
+      "group": "Analyse",
+      "title": "Built-in Tools",
+      "summary": "The analyses of the Tools tab, grouped by the question each one answers.",
+      "keywords": [
+        "Alluvial Plot",
+        "Annotation Match",
+        "Atlas Composition",
+        "Cell Communication",
+        "Cell-Type Distribution",
+        "Colocalization Plot",
+        "Depth Replay",
+        "Depth from Surface",
+        "Differential Abundance",
+        "Differential Analysis",
+        "Distance Gradient",
+        "Expression Landscape",
+        "Gating",
+        "Marker Dot Plot",
+        "Multi-omics Analysis",
+        "Multi-omics View",
+        "Niche Enrichment Plot",
+        "Pathway Gallery",
+        "Pathway Scores",
+        "QC by Annotation",
+        "Region Summary & Comparison",
+        "Ridgeline Plot",
+        "Section Comparison",
+        "Section Comparison · Stats",
+        "Section Comparison · gene",
+        "Section Comparison · types",
+        "Similar Spatial Genes",
+        "Spatial Gene Patterns",
+        "Tools",
+        "Tools tab",
+        "Under the Lens",
+        "Violin Plot",
+        "analyses",
+        "analysis",
+        "built-in",
+        "plot",
+        "statistics"
+      ],
+      "figure": {
+        "alt": "Nine tiles of results on the table, one for each group of the Tools tab, the section by cell type with a region drawn on it lifted in gold.",
+        "caption": "One question for each group of the Tools tab."
+      },
+      "sections": [
+        {
+          "title": "Composition",
+          "preview": [
+            "figure"
+          ],
+          "keywords": [
+            "Alluvial Plot",
+            "Cell-Type Distribution",
+            "Niche Enrichment Plot"
+          ]
+        },
+        {
+          "title": "Markers & Expression",
+          "preview": [
+            "figure"
+          ],
+          "keywords": [
+            "Differential Analysis",
+            "Marker Dot Plot",
+            "Ridgeline Plot",
+            "Violin Plot"
+          ]
+        },
+        {
+          "title": "Spatial Patterns",
+          "preview": [
+            "figure"
+          ],
+          "keywords": [
+            "Annotation Match",
+            "Depth from Surface",
+            "Distance Gradient",
+            "Expression Landscape",
+            "Similar Spatial Genes",
+            "Spatial Gene Patterns"
+          ]
+        },
+        {
+          "title": "Neighbourhoods & Communication",
+          "preview": [
+            "figure"
+          ],
+          "keywords": [
+            "Cell Communication",
+            "Colocalization Plot"
+          ]
+        },
+        {
+          "title": "Pathways",
+          "preview": [
+            "figure"
+          ],
+          "keywords": [
+            "Pathway Gallery",
+            "Pathway Scores"
+          ]
+        },
+        {
+          "title": "Regions & Populations",
+          "preview": [
+            "figure"
+          ],
+          "keywords": [
+            "Gating",
+            "Region Summary & Comparison",
+            "Under the Lens"
+          ]
+        },
+        {
+          "title": "Sections & Cohorts",
+          "preview": [
+            "figure"
+          ],
+          "keywords": [
+            "Atlas Composition",
+            "Differential Abundance",
+            "Section Comparison",
+            "Section Comparison · Stats",
+            "Section Comparison · gene",
+            "Section Comparison · types"
+          ]
+        },
+        {
+          "title": "Modalities",
+          "preview": [
+            "figure"
+          ],
+          "keywords": [
+            "Multi-omics Analysis",
+            "Multi-omics View"
+          ]
+        },
+        {
+          "title": "Data Quality",
+          "preview": [
+            "figure"
+          ],
+          "keywords": [
+            "Depth Replay",
+            "QC by Annotation"
+          ]
+        }
+      ]
+    },
+    {
       "slug": "exporting",
       "group": "Results",
       "title": "Export Results",
@@ -1483,122 +1645,6 @@
         "alt": "The Assistant panel beside a Spatial-Mux-seq mouse brain section coloured by cluster: its first notebook result, R01, a figure of chromatin signal against expression across RNA clusters, with its derivation script listed below.",
         "caption": "The notebook beside the viewer: R01, a figure an agent published with its script. Answers are model output; the notebook shows what ran."
       }
-    },
-    {
-      "slug": "immgenmaps",
-      "group": "ImmGen",
-      "title": "ImmGenMaps tutorial",
-      "summary": "Install PointillViz from the shared folder and open the ImmGenMaps colon as an atlas, Subtype under Class and Type.",
-      "keywords": [
-        "ImmGenMaps",
-        "ImmGen",
-        "colon",
-        "PointillViz-share",
-        "dist",
-        "dmg",
-        "installer",
-        "Mac app",
-        "Install PointillViz",
-        "Open Anyway",
-        "pixi",
-        "atlas",
-        "Multiple sections",
-        "Atlas view",
-        "Scan",
-        "sample_id",
-        "sections",
-        "Subtype",
-        "Type",
-        "Class",
-        "Cell Type Hierarchy",
-        "Split by Type",
-        "Drop these cells",
-        "Unspecified",
-        "Unresolved",
-        "X_spatial",
-        "IFQUANT",
-        "X_scVI",
-        "Import atlas"
-      ],
-      "sections": [
-        {
-          "title": "Install PointillViz",
-          "preview": [
-            "steps",
-            "caution",
-            "code"
-          ],
-          "keywords": [
-            "dmg",
-            "Install PointillViz",
-            "Applications",
-            "Dock",
-            "Open Anyway",
-            "Terminal",
-            "pixi install",
-            "pixi run serve",
-            "install.sh",
-            "Linux"
-          ]
-        },
-        {
-          "title": "Open the colon as an atlas",
-          "preview": [
-            "steps",
-            "figure"
-          ],
-          "keywords": [
-            "Upload",
-            "Multiple sections (Atlas view)",
-            "folder",
-            "Scan",
-            "Sections from",
-            "sample_id",
-            "X_spatial",
-            "Matrices",
-            "IFQUANT",
-            "X_pca",
-            "X_scVI",
-            "Embeddings",
-            "UMAP"
-          ]
-        },
-        {
-          "title": "Cell types by Subtype, under Class and Type",
-          "preview": [
-            "steps",
-            "figure"
-          ],
-          "keywords": [
-            "Cell types",
-            "Subtype",
-            "Cell Type Hierarchy",
-            "Class",
-            "Type",
-            "Split by Type",
-            "Drop these cells",
-            "Unspecified",
-            "Unresolved"
-          ]
-        },
-        {
-          "title": "Import and explore",
-          "preview": [
-            "steps",
-            "figure"
-          ],
-          "keywords": [
-            "Import atlas",
-            "Open",
-            "Multi",
-            "All",
-            "Single",
-            "sections",
-            "tree",
-            "Types tab"
-          ]
-        }
-      ]
     }
   ]
 }

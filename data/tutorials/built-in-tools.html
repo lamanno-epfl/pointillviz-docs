@@ -1,0 +1,247 @@
+<p>Every card of the <strong>Tools</strong> tab opens one of these; a card shows only when the open dataset can use it.</p>
+
+<h2 id="composition">Composition</h2>
+<div class="dv-ways" data-pv-tabs>
+<div class="dv-ways__rail" role="tablist" aria-label="Composition tools">
+<button class="dv-ways__tab" type="button" role="tab" id="bt-celltype-distribution" aria-controls="bt-celltype-distribution-p" aria-selected="true"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-celltype-distribution-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Cell-Type Distribution</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-alluvial" aria-controls="bt-alluvial-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-alluvial-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Alluvial Plot</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-niche-enrichment" aria-controls="bt-niche-enrichment-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-niche-enrichment-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Niche Enrichment Plot</span></button>
+</div>
+<div class="dv-ways__stage">
+<div class="dv-ways__panel" role="tabpanel" id="bt-celltype-distribution-p" aria-labelledby="bt-celltype-distribution">
+<h3 class="dv-choice__heading">Cell-Type Distribution</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-celltype-distribution-760.webp" srcset="../assets/media/tut-built-in-tools-celltype-distribution-760.webp 1x, ../assets/media/tut-built-in-tools-celltype-distribution-1520.webp 2x" width="760" height="570" alt="The placenta coloured by cell type beside the Statistics tab’s list of cell types, each with its count, share and a bar." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Cell-Type Distribution</span></li></ol><p class="dv-ways__finding"><strong>How many cells of each type?</strong> Every type’s count and share, largest first.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-alluvial-p" aria-labelledby="bt-alluvial">
+<h3 class="dv-choice__heading">Alluvial Plot</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-alluvial-760.webp" srcset="../assets/media/tut-built-in-tools-alluvial-760.webp 1x, ../assets/media/tut-built-in-tools-alluvial-1520.webp 2x" width="760" height="570" alt="The left lobe by cell type beside the Alluvial Plot: cell types on the left, joined by ribbons to the niches on the right." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Alluvial Plot</span></li><li><span>Compute</span></li></ol><p class="dv-ways__finding"><strong>How do two annotations of the same cells line up?</strong> One ribbon per pair of labels, as wide as the cells they share.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-niche-enrichment-p" aria-labelledby="bt-niche-enrichment">
+<h3 class="dv-choice__heading">Niche Enrichment Plot</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-niche-enrichment-760.webp" srcset="../assets/media/tut-built-in-tools-niche-enrichment-760.webp 1x, ../assets/media/tut-built-in-tools-niche-enrichment-1520.webp 2x" width="760" height="570" alt="The left lobe coloured by niche beside the Niche Enrichment panel: a heatmap of niches against cell types, from depleted in blue to enriched in red." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Niche Enrichment Plot</span></li></ol><p class="dv-ways__finding"><strong>Which cell types does each niche hold more of than chance?</strong> Every niche against every cell type, as a heatmap of log2 enrichment. With niches.</p></div>
+</div>
+</div>
+</div>
+
+<h2 id="markers-expression">Markers &amp; Expression</h2>
+<div class="dv-ways" data-pv-tabs>
+<div class="dv-ways__rail" role="tablist" aria-label="Markers &amp; Expression tools">
+<button class="dv-ways__tab" type="button" role="tab" id="bt-marker-dotplot" aria-controls="bt-marker-dotplot-p" aria-selected="true"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-marker-dotplot-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Marker Dot Plot</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-violin" aria-controls="bt-violin-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-violin-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Violin Plot</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-ridgeline-plot" aria-controls="bt-ridgeline-plot-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-ridgeline-plot-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Ridgeline Plot</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-split-violin-plot" aria-controls="bt-split-violin-plot-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-split-violin-plot-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Differential Analysis</span></button>
+</div>
+<div class="dv-ways__stage">
+<div class="dv-ways__panel" role="tabpanel" id="bt-marker-dotplot-p" aria-labelledby="bt-marker-dotplot">
+<h3 class="dv-choice__heading">Marker Dot Plot</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-marker-dotplot-760.webp" srcset="../assets/media/tut-built-in-tools-marker-dotplot-760.webp 1x, ../assets/media/tut-built-in-tools-marker-dotplot-1520.webp 2x" width="760" height="570" alt="The left lobe by cell type beside the Marker Dot Plot: eight genes across the niches, each dot coloured by mean expression and sized by the cells expressing." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Marker Dot Plot</span></li><li><span>Group by</span></li></ol><p class="dv-ways__finding"><strong>Which genes mark which groups?</strong> Dot colour for mean expression, dot size for the share of cells expressing.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-violin-p" aria-labelledby="bt-violin">
+<h3 class="dv-choice__heading">Violin Plot</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-2d-data-way-violin-760.webp" srcset="../assets/media/tut-2d-data-way-violin-760.webp 1x, ../assets/media/tut-2d-data-way-violin-1520.webp 2x" width="760" height="570" alt="Prl3a1 painted on the left lobe beside the Violin Plot grouped by niche: one niche rises well above the others." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Violin Plot</span></li><li><span>Niches</span></li></ol><p class="dv-ways__finding"><strong>How is one gene spread within each group?</strong> A violin per group, with its median and interquartile box.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-ridgeline-plot-p" aria-labelledby="bt-ridgeline-plot">
+<h3 class="dv-choice__heading">Ridgeline Plot</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-ridgeline-plot-760.webp" srcset="../assets/media/tut-built-in-tools-ridgeline-plot-760.webp 1x, ../assets/media/tut-built-in-tools-ridgeline-plot-1520.webp 2x" width="760" height="570" alt="Transcripts per cell painted on the left lobe beside the Ridgeline Plot: one density curve per cell type, stacked." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Ridgeline Plot</span></li></ol><p class="dv-ways__finding"><strong>How does a measurement shift between groups?</strong> Stacked density curves, one per group, on one axis.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-split-violin-plot-p" aria-labelledby="bt-split-violin-plot">
+<h3 class="dv-choice__heading">Differential Analysis</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-split-violin-plot-760.webp" srcset="../assets/media/tut-built-in-tools-split-violin-plot-760.webp 1x, ../assets/media/tut-built-in-tools-split-violin-plot-1520.webp 2x" width="760" height="570" alt="Tpbpa painted on the left lobe beside Differential Expression: two cell types compared, and a volcano plot of the genes higher in each." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Differential Analysis</span></li><li><span>Group A, Group B</span></li><li><span>Run differential expression</span></li></ol><p class="dv-ways__finding"><strong>Which genes differ between two groups?</strong> A volcano plot and a ranked table; a split violin for each gene you pick.</p></div>
+</div>
+</div>
+</div>
+
+<h2 id="spatial-patterns">Spatial Patterns</h2>
+<div class="dv-ways" data-pv-tabs>
+<div class="dv-ways__rail" role="tablist" aria-label="Spatial Patterns tools">
+<button class="dv-ways__tab" type="button" role="tab" id="bt-spatial-gene-patterns" aria-controls="bt-spatial-gene-patterns-p" aria-selected="true"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-spatial-gene-patterns-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Spatial Gene Patterns</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-annotation-match" aria-controls="bt-annotation-match-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-annotation-match-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Annotation Match</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-similar-spatial-genes" aria-controls="bt-similar-spatial-genes-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-similar-spatial-genes-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Similar Spatial Genes</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-landscape" aria-controls="bt-landscape-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-landscape-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Expression Landscape</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-distance-gradient" aria-controls="bt-distance-gradient-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-distance-gradient-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Distance Gradient</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-depth-from-surface" aria-controls="bt-depth-from-surface-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-depth-from-surface-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Depth from Surface</span></button>
+</div>
+<div class="dv-ways__stage">
+<div class="dv-ways__panel" role="tabpanel" id="bt-spatial-gene-patterns-p" aria-labelledby="bt-spatial-gene-patterns">
+<h3 class="dv-choice__heading">Spatial Gene Patterns</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-2d-data-way-rank-760.webp" srcset="../assets/media/tut-2d-data-way-rank-760.webp 1x, ../assets/media/tut-2d-data-way-rank-1520.webp 2x" width="760" height="570" alt="The Genes tab’s ranking of spatially variable genes beside the right lobe, where Prl3a1’s hotspot is lit in yellow." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Spatial Gene Patterns</span></li><li><span>Calculate spatial gene patterns</span></li></ol><p class="dv-ways__finding"><strong>Which genes form a spatial pattern?</strong> Genes ranked by Moran’s I, each with its hotspot on the tissue.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-annotation-match-p" aria-labelledby="bt-annotation-match">
+<h3 class="dv-choice__heading">Annotation Match</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-annotation-match-760.webp" srcset="../assets/media/tut-built-in-tools-annotation-match-760.webp 1x, ../assets/media/tut-built-in-tools-annotation-match-1520.webp 2x" width="760" height="570" alt="Prl3a1’s annotation match beside the right lobe: the best match, spongiotrophoblast cells, lit in yellow, and the other matches listed under it." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Annotation Match</span></li><li><span>A gene</span></li></ol><p class="dv-ways__finding"><strong>Which cell type or niche does a gene’s hotspot follow?</strong> The best match and the next ones, each with its score and test.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-similar-spatial-genes-p" aria-labelledby="bt-similar-spatial-genes">
+<h3 class="dv-choice__heading">Similar Spatial Genes</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-similar-spatial-genes-760.webp" srcset="../assets/media/tut-built-in-tools-similar-spatial-genes-760.webp 1x, ../assets/media/tut-built-in-tools-similar-spatial-genes-1520.webp 2x" width="760" height="570" alt="Genes ranked by how much their hotspot overlaps Prl3a1’s, beside the right lobe where the shared hotspot is yellow." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Similar Spatial Genes</span></li><li><span>A gene</span></li><li><span>Compare</span></li></ol><p class="dv-ways__finding"><strong>Which genes share a gene’s hotspot?</strong> Genes ranked by overlap; compare one to map where the two agree.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-landscape-p" aria-labelledby="bt-landscape">
+<h3 class="dv-choice__heading">Expression Landscape</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-2d-data-way-landscape-760.webp" srcset="../assets/media/tut-2d-data-way-landscape-760.webp 1x, ../assets/media/tut-2d-data-way-landscape-1520.webp 2x" width="760" height="570" alt="The left lobe as a landscape: each cell a column as tall as its Prl3a1 expression, coloured by cell type." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Expression Landscape</span></li></ol><p class="dv-ways__finding"><strong>Where does a gene rise across the tissue?</strong> Each cell a column, its height the expression, its colour the cell type. On 2D data.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-distance-gradient-p" aria-labelledby="bt-distance-gradient">
+<h3 class="dv-choice__heading">Distance Gradient</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-distance-gradient-760.webp" srcset="../assets/media/tut-built-in-tools-distance-gradient-760.webp 1x, ../assets/media/tut-built-in-tools-distance-gradient-1520.webp 2x" width="760" height="570" alt="A line drawn across the left lobe, its band shaded, beside the Distance Gradient panel set to Tpbpa." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Distance Gradient</span></li><li><span>Draw a line</span></li></ol><p class="dv-ways__finding"><strong>How does a gene or a cell type change along a path?</strong> Draw a line, a curve or a polygon: its profile follows on the tissue.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-depth-from-surface-p" aria-labelledby="bt-depth-from-surface">
+<h3 class="dv-choice__heading">Depth from Surface</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-depth-from-surface-760.webp" srcset="../assets/media/tut-built-in-tools-depth-from-surface-760.webp 1x, ../assets/media/tut-built-in-tools-depth-from-surface-1520.webp 2x" width="760" height="570" alt="An embryo inside its surface mesh, showing only the cells deeper than 49 µm, with the Surface to Interior slider under it." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Depth from Surface</span></li></ol><p class="dv-ways__finding"><strong>How deep below the surface does each cell sit?</strong> Each cell’s depth under the tissue surface, as a filter on the volume. On 3D data.</p></div>
+</div>
+</div>
+</div>
+
+<h2 id="neighbourhoods">Neighbourhoods &amp; Communication</h2>
+<div class="dv-ways" data-pv-tabs>
+<div class="dv-ways__rail" role="tablist" aria-label="Neighbourhoods &amp; Communication tools">
+<button class="dv-ways__tab" type="button" role="tab" id="bt-colocalization" aria-controls="bt-colocalization-p" aria-selected="true"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-colocalization-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Colocalization Plot</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-cell-communication" aria-controls="bt-cell-communication-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-cell-communication-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Cell Communication</span></button>
+</div>
+<div class="dv-ways__stage">
+<div class="dv-ways__panel" role="tabpanel" id="bt-colocalization-p" aria-labelledby="bt-colocalization">
+<h3 class="dv-choice__heading">Colocalization Plot</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-colocalization-760.webp" srcset="../assets/media/tut-built-in-tools-colocalization-760.webp 1x, ../assets/media/tut-built-in-tools-colocalization-1520.webp 2x" width="760" height="570" alt="The left lobe by cell type beside the Colocalization Matrix: every cell type against every other, bright where they are neighbours." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Colocalization Plot</span></li><li><span>Compute</span></li></ol><p class="dv-ways__finding"><strong>Which cell types sit next to each other?</strong> How often each type has another among its neighbours, as a matrix.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-cell-communication-p" aria-labelledby="bt-cell-communication">
+<h3 class="dv-choice__heading">Cell Communication</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-cell-communication-760.webp" srcset="../assets/media/tut-built-in-tools-cell-communication-760.webp 1x, ../assets/media/tut-built-in-tools-cell-communication-1520.webp 2x" width="760" height="570" alt="The Cell Communication tab’s ranked ligand–receptor pairs beside the left lobe coloured by cell type." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Cell Communication</span></li><li><span>A pair</span></li></ol><p class="dv-ways__finding"><strong>Which ligand–receptor pairs act between neighbouring cells?</strong> Pairs ranked by co-variation and proximity, each one mapped on the tissue.</p></div>
+</div>
+</div>
+</div>
+
+<h2 id="pathways">Pathways</h2>
+<div class="dv-ways" data-pv-tabs>
+<div class="dv-ways__rail" role="tablist" aria-label="Pathways tools">
+<button class="dv-ways__tab" type="button" role="tab" id="bt-pathway-scores" aria-controls="bt-pathway-scores-p" aria-selected="true"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-pathway-scores-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Pathway Scores</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-pathway-gallery" aria-controls="bt-pathway-gallery-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-pathway-gallery-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Pathway Gallery</span></button>
+</div>
+<div class="dv-ways__stage">
+<div class="dv-ways__panel" role="tabpanel" id="bt-pathway-scores-p" aria-labelledby="bt-pathway-scores">
+<h3 class="dv-choice__heading">Pathway Scores</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-pathway-scores-760.webp" srcset="../assets/media/tut-built-in-tools-pathway-scores-760.webp 1x, ../assets/media/tut-built-in-tools-pathway-scores-1520.webp 2x" width="760" height="570" alt="Both lobes painted by a pathway score, from blue in the junctional zone to orange in the labyrinth, with a cell’s score in its tooltip." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Pathway Scores</span></li><li><span>A gene set</span></li><li><span>Score</span></li></ol><p class="dv-ways__finding"><strong>Where is a pathway active?</strong> A score per cell for a Hallmark, Reactome or GO set, or your own genes.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-pathway-gallery-p" aria-labelledby="bt-pathway-gallery">
+<h3 class="dv-choice__heading">Pathway Gallery</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-pathway-gallery-760.webp" srcset="../assets/media/tut-built-in-tools-pathway-gallery-760.webp 1x, ../assets/media/tut-built-in-tools-pathway-gallery-1520.webp 2x" width="760" height="570" alt="The Pathway Gallery: six immune pathways, each one a map of both lobes in the same colour scale." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Pathway Gallery</span></li></ol><p class="dv-ways__finding"><strong>Which pathways follow a pattern?</strong> One map per pathway, side by side, to scan many at once.</p></div>
+</div>
+</div>
+</div>
+
+<h2 id="regions">Regions &amp; Populations</h2>
+<div class="dv-ways" data-pv-tabs>
+<div class="dv-ways__rail" role="tablist" aria-label="Regions &amp; Populations tools">
+<button class="dv-ways__tab" type="button" role="tab" id="bt-lasso-comparison" aria-controls="bt-lasso-comparison-p" aria-selected="true"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-lasso-comparison-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Region Summary &amp; Comparison</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-under-the-lens" aria-controls="bt-under-the-lens-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-under-the-lens-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Under the Lens</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-gating" aria-controls="bt-gating-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-gating-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Gating</span></button>
+</div>
+<div class="dv-ways__stage">
+<div class="dv-ways__panel" role="tabpanel" id="bt-lasso-comparison-p" aria-labelledby="bt-lasso-comparison">
+<h3 class="dv-choice__heading">Region Summary &amp; Comparison</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-2d-data-way-lasso-760.webp" srcset="../assets/media/tut-2d-data-way-lasso-760.webp 1x, ../assets/media/tut-2d-data-way-lasso-1520.webp 2x" width="760" height="570" alt="A lasso drawn around part of the left lobe beside the Region panel: the region’s cell types, each with its share." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Region Summary &amp; Comparison</span></li><li><span>Lasso</span></li></ol><p class="dv-ways__finding"><strong>What does a region hold, and how do two regions differ?</strong> Lasso a region for its cell types and top genes; a second region compares them.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-under-the-lens-p" aria-labelledby="bt-under-the-lens">
+<h3 class="dv-choice__heading">Under the Lens</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-under-the-lens-760.webp" srcset="../assets/media/tut-built-in-tools-under-the-lens-760.webp 1x, ../assets/media/tut-built-in-tools-under-the-lens-1520.webp 2x" width="760" height="570" alt="The loupe on the left lobe with callouts, beside the Under the Lens panel counting the cell types in view and under the loupe." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Under the Lens</span></li><li><span>Callouts</span></li><li><span>Loupe</span></li></ol><p class="dv-ways__finding"><strong>What is in view right now?</strong> The cells on screen and under the loupe, counted live as you move.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-gating-p" aria-labelledby="bt-gating">
+<h3 class="dv-choice__heading">Gating</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-2d-data-way-gating-760.webp" srcset="../assets/media/tut-2d-data-way-gating-760.webp 1x, ../assets/media/tut-2d-data-way-gating-1520.webp 2x" width="760" height="570" alt="Gating on Prl3a1 against Prl8a6: the cells inside the rectangle gate are red on the left lobe." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Gating</span></li><li><span>Draw a gate</span></li></ol><p class="dv-ways__finding"><strong>Which cells are high in two channels at once?</strong> A scatter of two genes or channels; the cells in the gate light up on the tissue.</p></div>
+</div>
+</div>
+</div>
+
+<h2 id="sections-cohorts">Sections &amp; Cohorts</h2>
+<div class="dv-ways" data-pv-tabs>
+<div class="dv-ways__rail" role="tablist" aria-label="Sections &amp; Cohorts tools">
+<button class="dv-ways__tab" type="button" role="tab" id="bt-section-comparison" aria-controls="bt-section-comparison-p" aria-selected="true"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-section-comparison-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Section Comparison · types</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-section-gene-comparison" aria-controls="bt-section-gene-comparison-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-section-gene-comparison-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Section Comparison · gene</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-stats-section-comparison" aria-controls="bt-stats-section-comparison-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-stats-section-comparison-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Section Comparison · Stats</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-atlas-composition" aria-controls="bt-atlas-composition-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-atlas-composition-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Atlas Composition</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-atlas-differential-abundance" aria-controls="bt-atlas-differential-abundance-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-atlas-differential-abundance-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Differential Abundance</span></button>
+</div>
+<div class="dv-ways__stage">
+<div class="dv-ways__panel" role="tabpanel" id="bt-section-comparison-p" aria-labelledby="bt-section-comparison">
+<h3 class="dv-choice__heading">Section Comparison · types</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-section-comparison-760.webp" srcset="../assets/media/tut-built-in-tools-section-comparison-760.webp 1x, ../assets/media/tut-built-in-tools-section-comparison-1520.webp 2x" width="760" height="570" alt="A 3D breast tumour beside the 3D Section Series: ten sections through it, and the cell-type composition of each as a stacked bar." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Section Comparison</span></li><li><span>Categorical composition</span></li></ol><p class="dv-ways__finding"><strong>How does the composition change through a volume?</strong> A series of sections cut through it, one stacked bar each. On 3D data.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-section-gene-comparison-p" aria-labelledby="bt-section-gene-comparison">
+<h3 class="dv-choice__heading">Section Comparison · gene</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-section-gene-comparison-760.webp" srcset="../assets/media/tut-built-in-tools-section-gene-comparison-760.webp 1x, ../assets/media/tut-built-in-tools-section-gene-comparison-1520.webp 2x" width="760" height="570" alt="CK8/18 painted on a 3D breast tumour beside the 3D Section Series: its mean, median and share expressing across ten sections." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Section Comparison</span></li><li><span>Gene expression</span></li></ol><p class="dv-ways__finding"><strong>How does a gene change through a volume?</strong> Its mean, median and share expressing, section by section. On 3D data.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-stats-section-comparison-p" aria-labelledby="bt-stats-section-comparison">
+<h3 class="dv-choice__heading">Section Comparison · Stats</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-stats-section-comparison-760.webp" srcset="../assets/media/tut-built-in-tools-stats-section-comparison-760.webp 1x, ../assets/media/tut-built-in-tools-stats-section-comparison-1520.webp 2x" width="760" height="570" alt="A schematic of the Statistics tab’s Section Comparison: grouped bars of three categories for each section." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Section Comparison</span></li></ol><p class="dv-ways__finding"><strong>How do the sections of a dataset differ?</strong> Each category’s share, or a measurement’s mean, per section. With two sections or more.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-atlas-composition-p" aria-labelledby="bt-atlas-composition">
+<h3 class="dv-choice__heading">Atlas Composition</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-atlas-composition-760.webp" srcset="../assets/media/tut-built-in-tools-atlas-composition-760.webp 1x, ../assets/media/tut-built-in-tools-atlas-composition-1520.webp 2x" width="760" height="570" alt="A schematic of Atlas Composition: one stacked bar of cell-type shares per section." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Atlas Composition</span></li></ol><p class="dv-ways__finding"><strong>How do cell-type shares vary across a cohort?</strong> One stacked bar per section, or per condition, over every cell. In an atlas.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-atlas-differential-abundance-p" aria-labelledby="bt-atlas-differential-abundance">
+<h3 class="dv-choice__heading">Differential Abundance</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-atlas-differential-abundance-760.webp" srcset="../assets/media/tut-built-in-tools-atlas-differential-abundance-760.webp 1x, ../assets/media/tut-built-in-tools-atlas-differential-abundance-1520.webp 2x" width="760" height="570" alt="A schematic of Differential Abundance: a volcano plot of cell types, those that change coloured on either side." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Differential Abundance</span></li><li><span>Covariate</span></li><li><span>Group A, Group B</span></li></ol><p class="dv-ways__finding"><strong>Which cell types change between two conditions?</strong> A volcano plot and a table, with sections as replicates. In an atlas with groups.</p></div>
+</div>
+</div>
+</div>
+
+<h2 id="modalities">Modalities</h2>
+<div class="dv-ways" data-pv-tabs>
+<div class="dv-ways__rail" role="tablist" aria-label="Modalities tools">
+<button class="dv-ways__tab" type="button" role="tab" id="bt-multiomics-analysis" aria-controls="bt-multiomics-analysis-p" aria-selected="true"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-multiomics-analysis-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Multi-omics Analysis</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-multiomics-view" aria-controls="bt-multiomics-view-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-multiomics-view-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Multi-omics View</span></button>
+</div>
+<div class="dv-ways__stage">
+<div class="dv-ways__panel" role="tabpanel" id="bt-multiomics-analysis-p" aria-labelledby="bt-multiomics-analysis">
+<h3 class="dv-choice__heading">Multi-omics Analysis</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-multiomics-analysis-760.webp" srcset="../assets/media/tut-built-in-tools-multiomics-analysis-760.webp 1x, ../assets/media/tut-built-in-tools-multiomics-analysis-1520.webp 2x" width="760" height="570" alt="The Multi-omics panel ranking genes by how RNA and ATAC are coupled, beside a brain section painted by one gene." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Multi-omics Analysis</span></li><li><span>Coupling</span></li></ol><p class="dv-ways__finding"><strong>Which features agree across two modalities?</strong> Genes ranked by coupling, joint states and lead–lag. With two modalities or more.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-multiomics-view-p" aria-labelledby="bt-multiomics-view">
+<h3 class="dv-choice__heading">Multi-omics View</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-multiomics-view-760.webp" srcset="../assets/media/tut-built-in-tools-multiomics-view-760.webp 1x, ../assets/media/tut-built-in-tools-multiomics-view-1520.webp 2x" width="760" height="570" alt="One gene on a brain section split in two, RNA on one side and ATAC on the other, beside the Multi-omics view controls." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Multi-omics View</span></li><li><span>Split</span></li></ol><p class="dv-ways__finding"><strong>How does one feature look in each modality?</strong> The modalities side by side, blended or split.</p></div>
+</div>
+</div>
+</div>
+
+<h2 id="data-quality">Data Quality</h2>
+<div class="dv-ways" data-pv-tabs>
+<div class="dv-ways__rail" role="tablist" aria-label="Data Quality tools">
+<button class="dv-ways__tab" type="button" role="tab" id="bt-qc-by-annotation" aria-controls="bt-qc-by-annotation-p" aria-selected="true"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-qc-by-annotation-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">QC by Annotation</span></button>
+<button class="dv-ways__tab" type="button" role="tab" id="bt-depth-replay" aria-controls="bt-depth-replay-p" aria-selected="false" tabindex="-1"><img class="dv-ways__thumb" src="../assets/media/tut-built-in-tools-depth-replay-thumb-256.webp" width="256" height="192" alt="" loading="lazy" decoding="async"><span class="dv-ways__name">Depth Replay</span></button>
+</div>
+<div class="dv-ways__stage">
+<div class="dv-ways__panel" role="tabpanel" id="bt-qc-by-annotation-p" aria-labelledby="bt-qc-by-annotation">
+<h3 class="dv-choice__heading">QC by Annotation</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-qc-by-annotation-760.webp" srcset="../assets/media/tut-built-in-tools-qc-by-annotation-760.webp 1x, ../assets/media/tut-built-in-tools-qc-by-annotation-1520.webp 2x" width="760" height="570" alt="QC distributions by annotation: a violin of genes per cell for each cell type." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>QC by Annotation</span></li><li><span>Group by</span></li><li><span>QC metric</span></li></ol><p class="dv-ways__finding"><strong>Is the quality even across groups?</strong> A violin of genes or transcripts per cell for each group.</p></div>
+</div>
+<div class="dv-ways__panel" role="tabpanel" hidden id="bt-depth-replay-p" aria-labelledby="bt-depth-replay">
+<h3 class="dv-choice__heading">Depth Replay</h3>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-built-in-tools-depth-replay-760.webp" srcset="../assets/media/tut-built-in-tools-depth-replay-760.webp 1x, ../assets/media/tut-built-in-tools-depth-replay-1520.webp 2x" width="760" height="570" alt="Molecules of four genes on the colon at a tenth of their depth, beside the Depth Replay panel’s saturation curves." loading="lazy" decoding="async"></div></figure>
+<div class="dv-ways__read"><ol class="dv-ways__path" aria-label="In the app"><li><span>Tools</span></li><li><span>Depth Replay</span></li></ol><p class="dv-ways__finding"><strong>Was the sample sequenced deep enough?</strong> Molecules thinned on the tissue, with saturation curves per gene. With transcripts.</p></div>
+</div>
+</div>
+</div>
