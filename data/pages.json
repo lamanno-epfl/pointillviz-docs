@@ -66,8 +66,8 @@
         "title": "PointillViz docs",
         "description": "PointillViz tutorials: installing, importing, 2D and 3D data, atlases, multimodal sections, images, polygons, transcripts, exporting results, designing figures, tools and the assistant.",
         "og_title": "PointillViz docs",
-        "og_description": "From your first import to your first figure: fifteen tutorials for PointillViz.",
-        "og_image_alt": "PointillViz docs: from your first import to your first figure, beside nine captures of the viewer."
+        "og_description": "Documentation and tutorials for PointillViz: from your first import to your first figure.",
+        "og_image_alt": "PointillViz docs, Documentation and Tutorials, beside nine pictures from the docs' cards."
       },
       "not_found": {
         "title": "Page not found · PointillViz docs",
