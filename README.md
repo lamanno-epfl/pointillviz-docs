@@ -85,7 +85,8 @@ A page is one entry of `pages` in `data/pages.json`:
 | `title`, `summary` | The page's name, and one line of at most 20 words. They are also its `<title>`, description and social card text |
 | `case` | Data pages only: `2d`, `3d`, `atlas` or `omics`, the homepage's four cases (colour and corner label) |
 | `keywords` | Hidden search terms: other names and spellings people type (`UMAP`, `MCP`, `tiff`, `h5ad`), and the names of the tools a page will cover. A result found only through one says so ("Covers UMAP") |
-| `links` | Optional buttons beside the page's status and links on its card, to the other two sites only (the Tool Store page links the store and its Build & publish page) |
+| `links` | Optional buttons beside the page's status and links on its card, to the other two sites only (the Tool Store page links the store and its Build & publish page). A link with `"card": false` shows on the page only |
+| `href` | For a page that lives on another PointillViz site (Build & publish a tool, on the Tool Store): its card and its entry in the contents lead straight there, and its address here (`/<slug>/`) redirects. Such a page has a picture for its card, no `sections` and no tutorial file; it is not in the sitemap and not counted as a tutorial |
 | `sections` | The outline. Each `preview` lists the house-style blocks of the placeholder; it shows two skeleton lines and the first block named. A section's own `keywords` send a match to that section: "violin" opens 2D data at The Tools gallery |
 | `figure` | The page's real capture: `alt`, `caption`, `meta` (technology · tissue · scale), and `note` when a picture needs a caption wherever it appears. The Multimodal page's figure also lists its `plates` (one per modality, with its hue) |
 

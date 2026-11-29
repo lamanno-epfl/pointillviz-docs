@@ -203,6 +203,8 @@
   background: var(--pv-accent);
   box-shadow: 0 0 10px var(--pv-accent-glow);
 }
+/* A page that lives on another PointillViz site: its entry carries the mark of a link out. */
+.dv-nav__link--out .dv-icon { width: 12px; height: 12px; margin-inline-start: -5px; color: var(--pv-text-3); }
 
 /* The drawer's page you are on opens onto its sections. */
 .dv-nav__secs {
@@ -1477,6 +1479,8 @@ p + .dv-choice--chips, .dv-choice__panel > p + .pv-steps { margin-top: 16px; }
 .dv-card .dv-caseline { margin: 0; font-size: var(--pv-text-2xs); color: inherit; opacity: 0.74; }
 .dv-card .dv-caseline::before { background: currentColor; box-shadow: none; }
 .dv-card__title { font-size: var(--pv-text-h4); font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; color: inherit; text-wrap: balance; }
+/* A card that leads to another PointillViz site says so after its name. */
+.dv-card__out { display: inline-block; width: 0.7em; height: 0.7em; margin-inline-start: 0.3em; vertical-align: -0.02em; stroke-width: 2; }
 .dv-card__links { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 3px; font-size: 0.8125rem; font-weight: 600; }
 .dv-card__links a {
   position: relative;

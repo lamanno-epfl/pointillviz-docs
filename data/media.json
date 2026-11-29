@@ -518,5 +518,25 @@
    }
   ],
   "thumb_alt": "Nine tiles of results on the table, one for each question of the Tools tab, the section by cell type with a region drawn on it lifted in gold."
+ },
+ "build-and-publish": {
+  "thumb": [
+   {
+    "file": "tut-build-and-publish-card-640.webp",
+    "w": 640,
+    "h": 400
+   },
+   {
+    "file": "tut-build-and-publish-card-960.webp",
+    "w": 960,
+    "h": 600
+   }
+  ],
+  "og": {
+   "file": "og/build-and-publish.jpg",
+   "w": 1200,
+   "h": 630
+  },
+  "thumb_alt": "The Tool Store as plates on the table, each one a tool's artwork, and a new tool, drawn as its code, its form and nine passed checks, coming down in violet onto the place kept for it."
  }
 }

@@ -1468,7 +1468,8 @@
         },
         {
           "label": "Build & publish",
-          "href": "https://store.pointillviz.com/publish/"
+          "href": "https://store.pointillviz.com/publish/",
+          "card": false
         }
       ],
       "sections": [
@@ -1510,6 +1511,31 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "build-and-publish",
+      "group": "Extend",
+      "title": "Build & publish a tool",
+      "summary": "Write a tool in Python or R, check it with the gates and publish it to the Tool Store.",
+      "keywords": [
+        "build",
+        "publish",
+        "author",
+        "write a tool",
+        "tool.py",
+        "tool.R",
+        "plugin.json",
+        "pvtool",
+        "gates",
+        "validate",
+        "pull request",
+        "registry",
+        "ORCID",
+        "example tool",
+        "AI assistant"
+      ],
+      "href": "https://store.pointillviz.com/publish/",
+      "sections": []
     },
     {
       "slug": "ai-assistant",
