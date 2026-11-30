@@ -462,189 +462,6 @@
       ]
     },
     {
-      "slug": "pathways",
-      "group": "Data",
-      "case": "2d",
-      "case_label": "2D section",
-      "title": "Pathways",
-      "summary": "Score Hallmark, Reactome, GO or your own gene sets in every cell, and compare them on the tissue.",
-      "keywords": [
-        "GO",
-        "Gene Ontology",
-        "Hallmark",
-        "MSigDB",
-        "My Pathways",
-        "Quick score",
-        "Reactome",
-        "Colour scale",
-        "Customize",
-        "control genes",
-        "gene set",
-        "gene sets",
-        "module score",
-        "ortholog",
-        "pathway gallery",
-        "score_genes",
-        "signature"
-      ],
-      "sections": [
-        {
-          "title": "Pick a gene set",
-          "preview": [
-            "steps"
-          ]
-        },
-        {
-          "title": "Score it on the tissue",
-          "preview": [
-            "figure"
-          ]
-        },
-        {
-          "title": "Compare sets in the gallery",
-          "preview": [
-            "figure"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "cell-communication",
-      "group": "Data",
-      "case": "2d",
-      "case_label": "2D section",
-      "title": "Cell communication",
-      "summary": "Rank the ligand–receptor pairs your gene panel measures, map them on the tissue and find their senders and receivers.",
-      "keywords": [
-        "Categories",
-        "Hide low–low",
-        "Jaccard",
-        "LIANA",
-        "LIANA+",
-        "Map",
-        "Min. expression",
-        "Min. non-zero",
-        "Moran",
-        "Moran’s R",
-        "NATMI",
-        "Neighbours",
-        "OmniPath",
-        "P-value",
-        "Pearson",
-        "SpatialDM",
-        "Spearman",
-        "analytic",
-        "bandwidth",
-        "bivariate Moran",
-        "cell-cell communication",
-        "co-variation",
-        "complex",
-        "consensus",
-        "cosine",
-        "cutoff",
-        "exponential",
-        "gaussian",
-        "heat map",
-        "heatmap",
-        "high–high",
-        "interaction",
-        "kNN",
-        "kernel",
-        "ligand",
-        "ligand-receptor",
-        "linear",
-        "local Moran",
-        "local score",
-        "low expression",
-        "low–low",
-        "mask_negatives",
-        "masked Spearman",
-        "misty_rbf",
-        "normalised product",
-        "nz_prop",
-        "permutation",
-        "permutations",
-        "product",
-        "proximity",
-        "receiver",
-        "receptor",
-        "sender",
-        "settings",
-        "specificity"
-      ],
-      "sections": [
-        {
-          "title": "Find a pair",
-          "preview": [
-            "steps",
-            "figure"
-          ]
-        },
-        {
-          "title": "Score a pair",
-          "preview": [
-            "steps",
-            "figure"
-          ],
-          "keywords": [
-            "Co-variation",
-            "Proximity",
-            "Show map",
-            "Within",
-            "Min. expression",
-            "median"
-          ]
-        },
-        {
-          "title": "Change the settings",
-          "preview": [
-            "figure"
-          ],
-          "keywords": [
-            "settings",
-            "Neighbours",
-            "kNN",
-            "kernel",
-            "gaussian",
-            "exponential",
-            "linear",
-            "misty_rbf",
-            "bandwidth",
-            "cutoff",
-            "Map",
-            "local score",
-            "local Moran",
-            "cosine",
-            "Pearson",
-            "Spearman",
-            "masked Spearman",
-            "Jaccard",
-            "product",
-            "normalised product",
-            "Hide low–low",
-            "mask_negatives",
-            "Categories",
-            "high–high",
-            "low–low",
-            "P-value",
-            "analytic",
-            "permutation",
-            "permutations",
-            "SpatialDM",
-            "Min. non-zero",
-            "nz_prop"
-          ]
-        },
-        {
-          "title": "Find the senders and receivers",
-          "preview": [
-            "figure",
-            "note"
-          ]
-        }
-      ]
-    },
-    {
       "slug": "3d-data",
       "group": "Data",
       "case": "3d",
@@ -1229,6 +1046,185 @@
       ]
     },
     {
+      "slug": "pathways",
+      "group": "Analyse",
+      "title": "Pathways",
+      "summary": "Score Hallmark, Reactome, GO or your own gene sets in every cell, and compare them on the tissue.",
+      "keywords": [
+        "GO",
+        "Gene Ontology",
+        "Hallmark",
+        "MSigDB",
+        "My Pathways",
+        "Quick score",
+        "Reactome",
+        "Colour scale",
+        "Customize",
+        "control genes",
+        "gene set",
+        "gene sets",
+        "module score",
+        "ortholog",
+        "pathway gallery",
+        "score_genes",
+        "signature"
+      ],
+      "sections": [
+        {
+          "title": "Pick a gene set",
+          "preview": [
+            "steps"
+          ]
+        },
+        {
+          "title": "Score it on the tissue",
+          "preview": [
+            "figure"
+          ]
+        },
+        {
+          "title": "Compare sets in the gallery",
+          "preview": [
+            "figure"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cell-communication",
+      "group": "Analyse",
+      "title": "Cell communication",
+      "summary": "Rank the ligand–receptor pairs your gene panel measures, map them on the tissue and find their senders and receivers.",
+      "keywords": [
+        "Categories",
+        "Hide low–low",
+        "Jaccard",
+        "LIANA",
+        "LIANA+",
+        "Map",
+        "Min. expression",
+        "Min. non-zero",
+        "Moran",
+        "Moran’s R",
+        "NATMI",
+        "Neighbours",
+        "OmniPath",
+        "P-value",
+        "Pearson",
+        "SpatialDM",
+        "Spearman",
+        "analytic",
+        "bandwidth",
+        "bivariate Moran",
+        "cell-cell communication",
+        "co-variation",
+        "complex",
+        "consensus",
+        "cosine",
+        "cutoff",
+        "exponential",
+        "gaussian",
+        "heat map",
+        "heatmap",
+        "high–high",
+        "interaction",
+        "kNN",
+        "kernel",
+        "ligand",
+        "ligand-receptor",
+        "linear",
+        "local Moran",
+        "local score",
+        "low expression",
+        "low–low",
+        "mask_negatives",
+        "masked Spearman",
+        "misty_rbf",
+        "normalised product",
+        "nz_prop",
+        "permutation",
+        "permutations",
+        "product",
+        "proximity",
+        "receiver",
+        "receptor",
+        "sender",
+        "settings",
+        "specificity"
+      ],
+      "sections": [
+        {
+          "title": "Find a pair",
+          "preview": [
+            "steps",
+            "figure"
+          ]
+        },
+        {
+          "title": "Score a pair",
+          "preview": [
+            "steps",
+            "figure"
+          ],
+          "keywords": [
+            "Co-variation",
+            "Proximity",
+            "Show map",
+            "Within",
+            "Min. expression",
+            "median"
+          ]
+        },
+        {
+          "title": "Change the settings",
+          "preview": [
+            "figure"
+          ],
+          "keywords": [
+            "settings",
+            "Neighbours",
+            "kNN",
+            "kernel",
+            "gaussian",
+            "exponential",
+            "linear",
+            "misty_rbf",
+            "bandwidth",
+            "cutoff",
+            "Map",
+            "local score",
+            "local Moran",
+            "cosine",
+            "Pearson",
+            "Spearman",
+            "masked Spearman",
+            "Jaccard",
+            "product",
+            "normalised product",
+            "Hide low–low",
+            "mask_negatives",
+            "Categories",
+            "high–high",
+            "low–low",
+            "P-value",
+            "analytic",
+            "permutation",
+            "permutations",
+            "SpatialDM",
+            "Min. non-zero",
+            "nz_prop"
+          ]
+        },
+        {
+          "title": "Find the senders and receivers",
+          "preview": [
+            "figure",
+            "note"
+          ]
+        }
+      ]
+    },
+    {
       "slug": "exporting",
       "group": "Results",
       "title": "Export Results",
@@ -1668,8 +1664,8 @@
         }
       ],
       "figure": {
-        "alt": "The Assistant panel beside a Spatial-Mux-seq mouse brain section coloured by cluster: its first notebook result, R01, a figure of chromatin signal against expression across RNA clusters, with its derivation script listed below.",
-        "caption": "The notebook beside the viewer: R01, a figure an agent published with its script. Answers are model output; the notebook shows what ran."
+        "alt": "The Assistant as an orb marked AI between four lenses: inspect, a tissue section in a viewfinder; analyse, a tool and its run button; navigate, a field of cells brought into view; report, a figure and a table. A question goes in above it, and under it are its three runtimes: Claude Code, ChatGPT Codex and Google Antigravity.",
+        "caption": "What the Assistant does with your data: inspect, analyse, navigate and report."
       }
     }
   ]

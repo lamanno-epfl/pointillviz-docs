@@ -381,23 +381,24 @@
    "w": 1600,
    "h": 1000
   },
-  "phone": [
-   {
-    "file": "ai-assistant-phone-720.webp",
-    "w": 720,
-    "h": 576
-   },
-   {
-    "file": "ai-assistant-phone-980.webp",
-    "w": 980,
-    "h": 784
-   }
-  ],
   "og": {
    "file": "og/ai-assistant.jpg",
    "w": 1200,
    "h": 630
-  }
+  },
+  "thumb": [
+   {
+    "file": "tut-ai-assistant-card-640.webp",
+    "w": 640,
+    "h": 400
+   },
+   {
+    "file": "tut-ai-assistant-card-960.webp",
+    "w": 960,
+    "h": 600
+   }
+  ],
+  "thumb_alt": "An orb marked AI between four lenses named inspect, analyse, navigate and report, a question above it and three runtimes under it."
  },
  "_home": {
   "plate": {

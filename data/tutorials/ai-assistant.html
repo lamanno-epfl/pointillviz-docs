@@ -1,4 +1,3 @@
-<!-- lead-figure: none -->
 <p>The Assistant needs one AI runtime, installed and signed in as described in <a href="../installation/">Installation</a>.</p>
 
 <h2>Ask a question</h2>
@@ -17,6 +16,29 @@
 <p>The agent runs the code it writes on the computer that serves PointillViz, with your permissions, and what it reads goes to the runtime’s provider. On a shared or sensitive machine, choose <strong>Ask</strong>.</p>
 </aside>
 
+<h2>Ask for an analysis</h2>
+<p>For a question no tab answers, the agent plans the analysis, writes and runs the code, and publishes figures, tables and a note.</p>
+<div class="dv-choice dv-choice--side" data-pv-tabs>
+<div class="dv-choice__list" role="tablist" aria-label="Two analyses the agent wrote">
+<button class="dv-choice__tab" type="button" role="tab" id="ana-axis" aria-controls="ana-axis-p" aria-selected="true"><span class="dv-choice__name">Along the tissue</span></button>
+<button class="dv-choice__tab" type="button" role="tab" id="ana-modal" aria-controls="ana-modal-p" aria-selected="false" tabindex="-1"><span class="dv-choice__name">Across modalities</span></button>
+</div>
+<div class="dv-choice__panel" role="tabpanel" id="ana-axis-p" aria-labelledby="ana-axis">
+<h3 class="dv-choice__heading">Along the tissue</h3>
+<div class="dv-split">
+<div class="dv-split__text"><p>The agent traced the rolled colon outward along its muscle layer, gave every cell a position on that line and scored each gene against it.</p></div>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-ai-assistant-roll-760.webp" srcset="../assets/media/tut-ai-assistant-roll-760.webp 1x, ../assets/media/tut-ai-assistant-roll-1520.webp 2x" width="760" height="620" alt="A question asking which genes change from the centre of a rolled mouse colon to its outer end. Under it the colon, coloured from purple at the centre of the roll to yellow at its outer end, and the opening of the agent’s note. Beside them a heatmap of thirty genes over twenty positions along the roll: one half of the genes is high in the first third of the roll, the other half in the rest." loading="lazy" decoding="async"></div><figcaption class="pv-figure__caption">The colon painted with the agent’s position along the roll, and its heatmap of genes over that position.</figcaption></figure>
+</div>
+</div>
+<div class="dv-choice__panel" role="tabpanel" id="ana-modal-p" aria-labelledby="ana-modal">
+<h3 class="dv-choice__heading">Across modalities</h3>
+<div class="dv-split">
+<div class="dv-split__text"><p>On a brain section measured for RNA, chromatin accessibility and two histone marks, the agent compared each gene’s three chromatin signals with its expression across the clusters, beside a shuffled control.</p></div>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-ai-assistant-chromatin-760.webp" srcset="../assets/media/tut-ai-assistant-chromatin-760.webp 1x, ../assets/media/tut-ai-assistant-chromatin-1520.webp 2x" width="760" height="525" alt="A question asking how a gene’s chromatin accessibility, H3K27ac and H3K27me3 change with its expression across the clusters. Under it the agent’s figure: on the left, H3K27ac and accessibility rise with expression and H3K27me3 falls; on the right, the per-gene correlations of the three signals with RNA over a grey shuffled control. Under the figure, the finding of the agent’s note." loading="lazy" decoding="async"></div><figcaption class="pv-figure__caption">The agent’s figure and the finding of its note.</figcaption></figure>
+</div>
+</div>
+</div>
+
 <h2>Ask about what you see</h2>
 <div class="dv-choice dv-choice--side" data-pv-tabs>
 <div class="dv-choice__list" role="tablist" aria-label="What goes with a question">
@@ -26,15 +48,15 @@
 <div class="dv-choice__panel" role="tabpanel" id="see-view-p" aria-labelledby="see-view">
 <h3 class="dv-choice__heading">The view</h3>
 <div class="dv-split">
-<div class="dv-split__text"><p>Each question carries the open dataset, the active tab and what colours the cells, so “the gene I am looking at” needs no name. Press <strong>@</strong> before sending to add a picture of the view.</p></div>
-<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/ai-sees-view-902.webp" srcset="../assets/media/ai-sees-view-902.webp 902w, ../assets/media/ai-sees-view-1804.webp 1804w" sizes="(min-width: 1200px) 760px, (min-width: 1024px) calc(100vw - 360px), calc(100vw - 32px)" width="1804" height="1006" alt="The maternal-fetal interface coloured by one gene, beside the Assistant answering a question that does not name the gene." loading="lazy" decoding="async"></div></figure>
+<div class="dv-split__text"><p>Each question carries the open dataset, the sections shown, the active tab and what colours the cells. With only the liver of a tissue array shown, “this liver” needs no name. Press <strong>@</strong> before sending to add a picture of the view.</p></div>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-ai-assistant-view-760.webp" srcset="../assets/media/tut-ai-assistant-view-760.webp 1x, ../assets/media/tut-ai-assistant-view-1520.webp 2x" width="760" height="523" alt="A question asking for the three zones of the liver lobule in this liver, with their known marker genes and the genes that follow them. Beside it the liver section as shown, uncoloured, over a strip of fourteen sections in which only the liver is lit, and the agent’s map of the same section in three zone colours with its key." loading="lazy" decoding="async"></div><figcaption class="pv-figure__caption">The one section shown, and the lobule zones the agent mapped on it from its veins.</figcaption></figure>
 </div>
 </div>
 <div class="dv-choice__panel" role="tabpanel" id="see-sel-p" aria-labelledby="see-sel">
 <h3 class="dv-choice__heading">A selection</h3>
 <div class="dv-split">
-<div class="dv-split__text"><p>Select cells first, for example with the lasso (see <a href="../2d-data/">2D data</a>). While the selection stands, its cells go with every question, so “my selection” means exactly those cells.</p></div>
-<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-ai-assistant-lasso-760.webp" srcset="../assets/media/tut-ai-assistant-lasso-760.webp 1x, ../assets/media/tut-ai-assistant-lasso-1520.webp 2x" width="760" height="472" alt="A lasso drawn on the maternal-fetal interface, beside a volcano plot in the Assistant." loading="lazy" decoding="async"></div><figcaption class="pv-figure__caption">NK cells inside the lasso against NK cells elsewhere, as a volcano plot.</figcaption></figure>
+<div class="dv-split__text"><p>Select cells first, for example with the lasso (see <a href="../2d-data/">2D data</a>). While the selection stands, its cells go with every question, so “the structure I selected” means exactly those cells.</p></div>
+<figure class="pv-figure"><div class="pv-figure__stage" data-theme="dark"><img src="../assets/media/tut-ai-assistant-selection-760.webp" srcset="../assets/media/tut-ai-assistant-selection-760.webp 1x, ../assets/media/tut-ai-assistant-selection-1520.webp 2x" width="760" height="584" alt="A question asking what the selected structure is and which cell types and genes set it apart. Under it a lasso around a cluster of cells in the colon, beside the agent’s bar chart of the twenty genes most raised in the selection, Il22ra2, Cxcl13 and Ltb first. Under them the opening of the agent’s note, which calls the selection a compact immune aggregate." loading="lazy" decoding="async"></div><figcaption class="pv-figure__caption">The lassoed cells, the agent’s chart of the genes most raised in them, and the opening of its note.</figcaption></figure>
 </div>
 </div>
 </div>

@@ -81,7 +81,7 @@ A page is one entry of `pages` in `data/pages.json`:
 | Field | Meaning |
 |---|---|
 | `slug` | The folder and the address: `importing` is served at `/importing/` |
-| `group` | One of the `groups` (Start, Data, Layers, Results, Extend). Pages are listed in group order |
+| `group` | One of the `groups` (Start, Data, Layers, Analyse, Results, Extend). Pages are listed in group order |
 | `title`, `summary` | The page's name, and one line of at most 20 words. They are also its `<title>`, description and social card text |
 | `case` | Data pages only: `2d`, `3d`, `atlas` or `omics`, the homepage's four cases (colour and corner label) |
 | `keywords` | Hidden search terms: other names and spellings people type (`UMAP`, `MCP`, `tiff`, `h5ad`), and the names of the tools a page will cover. A result found only through one says so ("Covers UMAP") |
