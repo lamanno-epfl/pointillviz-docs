@@ -1892,3 +1892,28 @@ p + .dv-choice--chips, .dv-choice__panel > p + .pv-steps { margin-top: 16px; }
 .dv-ways__tab[aria-selected="true"] .dv-ways__thumb { box-shadow: 0 0 0 2px var(--dv-hue, var(--pv-accent)); }
 .dv-ways__path li, .dv-ways__path + .dv-ways__path::before { font-size: 0.8125rem; }
 @media (min-width: 480px) { .dv-ways__name { font-size: 0.8125rem; } }
+
+/* A strip whose tabs are kinds of data (Example Datasets): a tab and its panel
+   take the colour of the kind, as the home's Data cards do. On the light page
+   the panel's words take the deeper colour. */
+.dv--page .dv-ways .dv-ways__tab[data-hue="gold"],   .dv-ways__panel[data-hue="gold"]   { --dv-hue: var(--pv-gold); }
+.dv--page .dv-ways .dv-ways__tab[data-hue="violet"], .dv-ways__panel[data-hue="violet"] { --dv-hue: var(--pv-violet); }
+.dv--page .dv-ways .dv-ways__tab[data-hue="cyan"],   .dv-ways__panel[data-hue="cyan"]   { --dv-hue: var(--pv-cyan); }
+.dv--page .dv-ways .dv-ways__tab[data-hue="pink"],   .dv-ways__panel[data-hue="pink"]   { --dv-hue: var(--pv-pink); }
+[data-theme="light"] .dv-ways__panel[data-hue="gold"]   { --dv-hue: var(--pv-gold-deep); }
+[data-theme="light"] .dv-ways__panel[data-hue="violet"] { --dv-hue: #6B3FC4; }
+[data-theme="light"] .dv-ways__panel[data-hue="cyan"]   { --dv-hue: #076A8E; }
+[data-theme="light"] .dv-ways__panel[data-hue="pink"]   { --dv-hue: #B8326F; }
+
+/* Facts in place of a path: the same chips with no arrows between them, the
+   first one (the kind of data) in the colour of its panel, as the dataset's
+   name is. */
+.dv-ways__path--facts li + li::before { content: none; }
+.dv-body--written .dv-ways__path--facts { padding-left: 0; }
+.dv-body--written .dv-ways__path--facts li + li { margin-top: 0; }
+.dv-ways__path--facts li:first-child > span {
+  border-color: color-mix(in srgb, var(--dv-hue, var(--pv-accent)) 55%, transparent);
+  background: color-mix(in srgb, var(--dv-hue, var(--pv-accent)) 10%, var(--pv-surface));
+  color: var(--dv-hue, var(--pv-accent));
+}
+.dv-ways__path--facts + .dv-ways__finding strong { color: var(--dv-hue, var(--pv-accent)); }

@@ -539,5 +539,45 @@
    "h": 630
   },
   "thumb_alt": "The Tool Store as plates on the table, each one a tool's artwork, and a new tool, drawn as its code, its form and nine passed checks, coming down in violet onto the place kept for it."
+ },
+ "example-datasets": {
+  "card": {
+   "file": "example-datasets-640.webp",
+   "w": 640,
+   "h": 400
+  },
+  "mid": {
+   "file": "example-datasets-960.webp",
+   "w": 960,
+   "h": 600
+  },
+  "large": {
+   "file": "example-datasets-1280.webp",
+   "w": 1280,
+   "h": 800
+  },
+  "xl": {
+   "file": "example-datasets-1600.webp",
+   "w": 1600,
+   "h": 1000
+  },
+  "og": {
+   "file": "og/example-datasets.jpg",
+   "w": 1200,
+   "h": 630
+  },
+  "thumb": [
+   {
+    "file": "tut-example-datasets-card-640.webp",
+    "w": 640,
+    "h": 400
+   },
+   {
+    "file": "tut-example-datasets-card-960.webp",
+    "w": 960,
+    "h": 600
+   }
+  ],
+  "thumb_alt": "Six plates on a table, one for each example dataset; the placenta’s plate hangs above its place, in colour up to a bright line and grey beyond it."
  }
 }

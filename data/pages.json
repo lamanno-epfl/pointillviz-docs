@@ -242,6 +242,133 @@
       }
     },
     {
+      "slug": "example-datasets",
+      "group": "Start",
+      "title": "Example Datasets",
+      "summary": "Open six public datasets from the home page: each is downloaded from Zenodo and converted automatically.",
+      "keywords": [
+        "examples",
+        "example data",
+        "example dataset",
+        "demo",
+        "demo data",
+        "sample data",
+        "test data",
+        "public data",
+        "download",
+        "Zenodo",
+        "DOI",
+        "archive",
+        "zip",
+        "h5ad",
+        ".h5ad",
+        "AnnData",
+        "Xenium",
+        "Xenium 5K",
+        "ImmGenMaps",
+        "colon",
+        "placenta",
+        "fetal-maternal interface",
+        "maternal-fetal interface",
+        "tissue array",
+        "tissue microarray",
+        "TMA",
+        "embryo",
+        "E7",
+        "cycleHCR",
+        "breast cancer",
+        "HER2",
+        "IMC",
+        "imaging mass cytometry",
+        "brain",
+        "MuxSeq",
+        "Spatial-Mux-seq",
+        "multi-omics",
+        "multimodal",
+        "Gandin",
+        "Kuett",
+        "Guo",
+        "datasets folder",
+        "uploads"
+      ],
+      "figure": {
+        "alt": "Six plates on a table, one for each example dataset; the placenta’s plate hangs above its place, in colour up to a bright line and grey beyond it.",
+        "caption": "The six example datasets, one of them still arriving."
+      },
+      "sections": [
+        {
+          "title": "Download an example",
+          "preview": [
+            "steps",
+            "figure"
+          ],
+          "keywords": [
+            "Example Datasets",
+            "Download",
+            "Open",
+            "Choose view",
+            "convert",
+            "conversion",
+            "progress",
+            "Cancel"
+          ]
+        },
+        {
+          "title": "The six datasets",
+          "preview": [
+            "figure"
+          ],
+          "keywords": [
+            "colon",
+            "placenta",
+            "embryo",
+            "breast cancer",
+            "tissue array",
+            "brain",
+            "2D",
+            "3D",
+            "atlas",
+            "multimodal",
+            "cells",
+            "genes",
+            "proteins",
+            "size"
+          ]
+        },
+        {
+          "title": "Where the files are saved",
+          "preview": [
+            "note"
+          ],
+          "keywords": [
+            "datasets",
+            "uploads",
+            "uploads/examples",
+            "h5ad",
+            "folder",
+            "path",
+            "disk",
+            "saved"
+          ]
+        },
+        {
+          "title": "The archives on Zenodo",
+          "preview": [
+            "note"
+          ],
+          "keywords": [
+            "Zenodo",
+            "DOI",
+            "10.5281/zenodo.24279338",
+            "record",
+            "zip",
+            "README",
+            "transcripts"
+          ]
+        }
+      ]
+    },
+    {
       "slug": "importing",
       "group": "Start",
       "title": "Importing",
